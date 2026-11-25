@@ -53,12 +53,12 @@ source-code: https://github.com/thoreau-essays/concord-river-map
 # title: Main title displayed prominently on the cover page (required)
 title: Thoreau’s Concord River Map
 #
-# author: Appears as "by [Author Name]" beneath the title on cover page (optional)
+author: Robert Thorson <br />With Jenifer Ishee and Beth Witherell
 # - If provided, this displays instead of the tagline
 # - Leave blank to show tagline instead
 # - You can use HTML to add line breaks or additional attribution:
 #   author: "Author Name<br>Edited by Editor Name<br>Translated by Translator Name"
-author:
+# author: 
 #
 # tagline: A subtitle/tagline that appears beneath the title (optional)
 # - Only displays if "author" field is empty
