@@ -3,6 +3,8 @@ title: Explore Thoreau’s Map
 order: 4
 ---
 
+Thoreau's scroll map is on high-quality tracing paper glued to a thin canvas backing (surveyor’s cloth). On the paper is writing and drawing in three colors of ink, plus pencil. The hand-written text ranges from clear to illegible and other markings from sharp to faint. 
+
 Scroll down to learn more about specific locations on Thoreau's map, or use the zoom and full-screen buttons to explore the map on your own. You can use the "+" and <q>-</q> buttons to zoom in and out; you can also zoom and navigate with your mouse or trackpad as you would in Google Maps. (Note: These interactive features work on desktop and tablet but not mobile.)
 
 {% include essay/feature/scrolly-map.html tile-path="/assets/tiles/rivermap" image-width="15226" image-height="2554" layout="sidecar" max-zoom="6" min-zoom="3" interactive="true" %}
