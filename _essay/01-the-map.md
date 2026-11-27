@@ -7,7 +7,7 @@ My book *The Boatman: Henry David Thoreau’s River Years* (20--) was inspired b
 
 The scroll map is sometimes erroneously called Thoreau’s “River Survey.” Thoreau did no instrumental surveying for this project; rather, he compiled information from multiple sources, two of which were leveling surveys.
 
-<img src="../assets/img/rivermap.jpg" alt="Full-length view of Thoreau's river map. At this scale, handwriting on the map is too small to read" style="width:99%;" />
+<a href="../assets/img/rivermap_15226X2554.jpg"><img src="../assets/img/rivermap.jpg" alt="Full-length view of Thoreau's river map. At this scale, handwriting on the map is too small to read" style="width:99%;" /></a>
 
 In 1977, historian of material culture James Deetz argued in his book *In Small Things Forgotten* that material objects, as with texts, are a direct product of human thought, and thus should be studied as important contributors to our understandings of culture and society. Since then, the expanding field of American material culture studies has focused on the creation and life of objects; how humans have built, used, transported, and interacted with objects; and the deeper hidden histories revealing how objects have shaped societies from a cultural and political perspective. The field is multi-disciplinary, encompassing history, archaeology, anthropology, religious studies, and the arts. Thoreau’s interest in and use of material objects is well known. 
 
