@@ -21,6 +21,10 @@ The first, appearing about midway along the length of the map and near the top e
 
 The second, at the map's lower right, reads, "PLAN of CONCORD River from East Sudbury to Billerica Mills, 22.15 Miles, To be used on a trial in the S. J. Court, Sudbury & East Sudbury Meadow Corporation vs. Middlesex Canal, Taken by agreement of Parties By L. Baldwin, Civil Engineer. Surveyed & Drawn by B. F. Perham. May 1834"
 
+{% include essay/feature/scrolly-step.html map-x="12800" map-y="2255" map-zoom="6" %}
+
+Thoreau's scale is 60 rods to an inch.
+
 {% include essay/feature/scrolly-step.html map-x="8104" map-y="2025" map-zoom="6" %}
 
 Another feature on the map.

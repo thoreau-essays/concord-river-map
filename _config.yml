@@ -51,9 +51,9 @@ source-code: https://github.com/thoreau-essays/concord-river-map
 # These fields control what appears on your homepage cover/title page
 #
 # title: Main title displayed prominently on the cover page (required)
-title: Thoreau’s Concord River Map
+title: The Map and the Table
 #
-author: Robert Thorson <br />With Jenifer Ishee and Beth Witherell
+# author: Robert Thorson <br />With Jenifer Ishee and Beth Witherell
 # - If provided, this displays instead of the tagline
 # - Leave blank to show tagline instead
 # - You can use HTML to add line breaks or additional attribution:
@@ -65,7 +65,7 @@ author: Robert Thorson <br />With Jenifer Ishee and Beth Witherell
 # - Use for descriptive subtitle or project tagline
 # - Can also use HTML for multi-line display:
 #   tagline: "A Digital Edition<br>Published 2024"
-tagline: A tour
+tagline: A Tale of Two Objects<br />by Robert Thorson, with Jenifer Ishee and Beth Witherell
 #
 # METADATA FIELDS (for search engines and social media):
 #
