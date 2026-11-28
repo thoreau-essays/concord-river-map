@@ -3,4 +3,11 @@
     This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
 
+p.caption {
+    font-size: 85%;
+    margin-top: 0px;
+    margin-bottom: 1.75em;
+    /* line-height: .1em; */
+    font-style: italic;
+}
 

@@ -11,6 +11,8 @@ With the table framing the scroll map, we took the opportunity to photograph the
 
 <img src="../assets/img/map_on_table_oblique.jpg" alt="Oblique view of Thoreau's scroll map laid out on the Thoreau family dining table" style="width:99%;" />
 
+<p class="caption">Overhead and oblique views of Thoreau's river map when laid on the family dining table.</p>
+
 Pending further evidence, we offer the hypothesis that the scroll map was scaled to the dimensions of the dining table. If the hypothesis is true, this second most important scientific map Thoreau made was influenced by this piece of family furniture and was created in the midst of family activities. Regardless, we offer these photos and reflections as a reminder of the importance of the material culture that supported Thoreau’s intellectual contributions.
 
 As David Wood’s *An Observant Eye* and Ivan Gaskell’s *Mindprints* remind us, in different ways, there is a strong link between Thoreau’s words and the underlay of material culture. Reasoning by analogy, if *Walden* is forever coupled with Thoreau’s small green desk in his private spaces, then Henry’s important scroll map should perhaps be coupled in our minds with the Thoreau family dining table. <!-- is likely coupled with the family’s dining table in a public space. -->
