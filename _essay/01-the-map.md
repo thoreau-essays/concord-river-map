@@ -3,7 +3,7 @@ title: The Map
 order: 1
 ---
 
-My book *The Boatman: Henry David Thoreau’s River Years* (20--) was inspired by a map that Thoreau drew in 1859, when he was 42. This map was the “Rosetta Stone” for his River Project of 1859-1860, the most rigorously analytical work of his lifetime. More broadly, it was “the nautical chart of his boatman’s life, and an important clue to a turning point in American environmental history.” It is the second-most important of Thoreau’s archived maps, trumped only by the 1846 survey of Walden Pond drawn when he was 28. In the book, I dubbed it his “scroll map” because he used it like a scroll — rolled and unrolled at both ends — during field investigations by boat. 
+My book *The Boatman: Henry David Thoreau’s River Years* (Harvard University Press, 2017) was inspired by a map that Thoreau drew in 1859, when he was 42. This map was the “Rosetta Stone” for his River Project of 1859-1860, the most rigorously analytical work of his lifetime. More broadly, it was “the nautical chart of his boatman’s life, and an important clue to a turning point in American environmental history.” It is the second-most important of Thoreau’s archived maps, trumped only by the 1846 survey of Walden Pond drawn when he was 28. In the book, I dubbed it his “scroll map” because he used it like a scroll — rolled and unrolled at both ends — during field investigations by boat. 
 
 The scroll map is sometimes erroneously called Thoreau’s “River Survey.” Thoreau did no instrumental surveying for this project; rather, he compiled information from multiple sources, two of which were leveling surveys.
 
