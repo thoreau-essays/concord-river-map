@@ -7,8 +7,8 @@ On July 10, 2026 at the 85th Annual Gathering of the Thoreau Society, I was pres
 
 In the WWP exhibit notes, “The Thoreau Family Dining Table” is described as American-made, composed of black walnut with secondary components of ash, and dating to circa 1850. The table is a circle 48 inches (4 ft) in diameter without its leaves. When its four leaves are inserted, each being 14 inches wide, the table is 104 inches (8.51 ft) long. The tabletop rests on a sliding wood frame (square-to-rectangular) supported by four spool-turned legs, one at each corner, with casters. A uniform coat of varnish covers what appear to be four different stains. The provenance of the table owned by John Sr. and Cynthia before being inherited by Sophia, is documented by the WWP. It passed through the hands of nine intermediate owners between 1873, when Sophia sold the family home at 255 Main Street, and 2024 when it was gifted to the WWP by David and Louisa Birch.
 
-<img src="../assets/img/dining_table.jpg" alt="The Thoreau family dining table on display at the Thoreau Institute Library of the Walden Woods Project" style="width:99%;" />
-<p class="caption">The Thoreau family dining table on display at the Thoreau Institute Library.</p>
+<img src="../assets/img/dining_table.jpg" alt="The Thoreau family dining table on display at the Walden Woods Project Library of the Walden Woods Project" style="width:99%;" />
+<p class="caption">The Thoreau family dining table on display at the Walden Woods Project Library.</p>
 
 The conversation revolved around whether Thoreau had used the dining table to create his scroll map. The length of the table made it a good fit for the map. Could we bring the two objects together to see how the map would look spread out on the table? Beth had previously emailed me about this, suggesting that a photograph of the map on the table “might inspire people to think about the material lives of Thoreau's manuscripts and the circumstances in which they were created: for many, this would be a new and fascinating lens through which to view Thoreau's work.” 
 

@@ -5,7 +5,7 @@ order: 4
 
 Thoreau's scroll map is on high-quality tracing paper glued to a thin canvas backing (surveyor’s cloth). On the paper is writing and drawing in three colors of ink, plus pencil. The hand-written text ranges from clear to illegible and other markings from sharp to faint. 
 
-The map is archived at the Concord Free Public Library, where it is Document 107a in the Henry David Thoreau Land and Property Surveys in the library’s William Munroe Special Collections. It is used here with permission.
+The map is archived at the [Concord Free Public Library](https://concordlibrary.org), where it is [Document 107a](https://concordlibrary.org/special-collections/thoreau-surveys/107a) in the Henry David Thoreau Land and Property Surveys in the library’s William Munroe Special Collections. It is used here with permission.
 
 Scroll down to learn more about specific locations on Thoreau's map, or use the zoom and full-screen buttons to explore the map on your own. You can use the "+" and <q>-</q> buttons to zoom in and out; you can also zoom and navigate with your mouse or trackpad as you would in Google Maps. (Note: These interactive features work on desktop and tablet but not mobile.)
 
@@ -36,5 +36,3 @@ Another feature on the map.
 Yet another feature on the map.
 
 {% include essay/feature/scrolly-end.html %}
-
-Thoreau's scroll map is archived at the Concord Free Public Library, where it is Document 107a in the Henry David Thoreau Land and Property Surveys in the library’s William Munroe Special Collections. Used with permission.
