@@ -7,7 +7,7 @@ Thoreau's scroll map is on high-quality tracing paper glued to a thin canvas bac
 
 The map is archived at the [Concord Free Public Library](https://concordlibrary.org), where it is [Document 107a](https://concordlibrary.org/special-collections/thoreau-surveys/107a) in the Henry David Thoreau Land and Property Surveys in the library’s William Munroe Special Collections. It is used here with permission.
 
-With your cursor positioned on the left side of this page, scroll down to learn more about specific locations on Thoreau's map, or use the zoom and full-screen buttons to explore the map on your own. You can use the "+" and <q>-</q> buttons to zoom in and out; you can also zoom and navigate with your mouse or trackpad as you would in Google Maps. (Note: These interactive features work on desktop and tablet but not mobile.)
+**With your cursor positioned on the left side of this page,** scroll down to learn more about specific locations on Thoreau's map. You can use the "+" and <q>-</q> buttons to zoom in and out; you can also zoom and navigate with your mouse or trackpad as you would in Google Maps. (Note: These interactive features work on desktop and tablet but not mobile.)
 
 {% include essay/feature/scrolly-map.html tile-path="/assets/tiles/rivermap" image-width="15226" image-height="2554" layout="sidecar" max-zoom="6" min-zoom="3" interactive="true" %}
 

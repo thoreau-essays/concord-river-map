@@ -9,11 +9,11 @@ text-search: true
 
 ## About the authors
 
-**Robert M. Thorson** teaches in the Department of Earth Sciences at University of Connecticut. 
+**Robert M. Thorson** teaches in the Department of Earth Sciences at [University of Connecticut](https://uconn.edu/). 
 
-**Jenifer Ishee** is Curator/Administrator at The Walden Woods Project Library. 
+**Jenifer Ishee** is Curator/Administrator at [The Walden Woods Project Library](https://www.walden.org/what-we-do/library/). 
 
-**Beth Witherell** is Editor-in-Chief of *The Writings of Henry D. Thoreau*, University of California Santa Barbara Library.
+**Beth Witherell** is Editor-in-Chief of [*The Writings of Henry D. Thoreau*](https://thoreau.library.ucsb.edu/), University of California Santa Barbara Library.
 
 ## About Digital Thoreau
 
